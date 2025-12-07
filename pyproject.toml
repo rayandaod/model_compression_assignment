@@ -1,0 +1,13 @@
+[project]
+name = "model-compression-assignment"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "neural-compressor>=3.6",
+    "pydub>=0.25.1",
+    "torch>=2.9.1",
+    "torchaudio>=2.9.1",
+    "torchvision>=0.24.1",
+]
