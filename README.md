@@ -1,0 +1,1 @@
+This is the result of a take-home assignment taken in August 2023 as part of an interview process.
